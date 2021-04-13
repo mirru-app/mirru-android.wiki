@@ -1,3 +1,4 @@
 Guides for Users
 
-Guides for Developer and Designers
+* Guides for Development and Design * 
+* [Example User Test](https://github.com/mirru-app/mirru-android/wiki/Example-User-Test)
