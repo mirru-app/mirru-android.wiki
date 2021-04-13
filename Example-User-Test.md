@@ -14,8 +14,7 @@ We will guide you through how to use the app with the hand, and give you a coupl
 * Can the user successfully pick up the objects with pinch and tripod grip?
 
 ### Questions
-* What do you think? 
-* Why/What/When/Where/How?
+* What do you think? (Why/What/When/Where/How?)
 * What did you think about the button?
 * What did you think about the thumb control?
 * Would you rather the thumb have a freeze option or have the thumb toggle in and out?
