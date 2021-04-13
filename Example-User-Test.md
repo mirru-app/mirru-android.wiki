@@ -7,9 +7,9 @@ Coming from a user who has read our website and downloaded the app on their own 
 ## Test
 We will guide you through how to use the app with the hand, and give you a couple of minutes to get used to it. Once you feel comfortable, please go through the series of activities in the list to pick up. We are curious to see how you would maneuver these tasks with little help, but you can always ask us for help if you need.
 
-## Guide
+## User Manual / Guide
 
-This app connects with bluetooth. the name of the hand is “Brunel Hand”.
+"This app connects with bluetooth. the name of the hand is “Brunel Hand”."
 
 ### How to Pick up the cup:
 * Hit record, then hold the grip until the timer runs out 
@@ -32,7 +32,6 @@ Hold button
 
 * How to load saved grip
 * (Quick Triple click)
-
 
 ## Success Metrics
 
