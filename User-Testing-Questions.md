@@ -4,10 +4,10 @@ Users of prosthesis usually sit with their doctor to have some time to learn how
 ### Objective
 Coming from a user who has read our website and downloaded the app on their own and built their hand with someone’s help, we want to assess how well the user understands the UI interface with little introduction and the user-friendliness of using the app with the hand. We will also find out the accuracy of how well the grips function, and how the user could intend to use the app in their own life.
 
-## Test
+### Test
 We will guide you through how to use the app with the hand, and give you a couple of minutes to get used to it. Once you feel comfortable, please go through the series of activities in the list to pick up. We are curious to see how you would maneuver these tasks with little help, but you can always ask us for help if you need.
 
-## Success Metrics
+### Success Metrics
 
 * What percentage of the user base would be open to keep trying it at home?
 * Can the user successfully pick up the objects with fist and hook grip?
