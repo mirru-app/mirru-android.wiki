@@ -1,5 +1,5 @@
 ### Background 
-Users of prosthesis usually sit with their doctor to have some time to learn how to use their new prosthesis. In the situation of our app, users will most likely stumble upon it or hear about it through a friend, and work with someone to have it printed. The app will direct users to our website for more information about how to use it. That will be their “doctor office visit” to learn how to use the app.
+Users of prosthesis usually sit with their doctor to have some time to learn how to use their new prosthesis. In the situation of our app, users will most likely stumble upon it or hear about it through a friend, and work with someone to have it printed. During the testing, we will give them instructions of how to use the app. This will be their “doctor office visit” to learn how to use the app.
 
 ### Objective
 Coming from a user who has read our website and downloaded the app on their own and built their hand with someone’s help, we want to assess how well the user understands the UI interface with little introduction and the user-friendliness of using the app with the hand. We will also find out the accuracy of how well the grips function, and how the user could intend to use the app in their own life.
