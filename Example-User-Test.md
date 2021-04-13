@@ -11,7 +11,7 @@ We will guide you through how to use the app with the hand, and give you a coupl
 
 "This app connects with bluetooth. the name of the hand is “Brunel Hand”."
 
-### How to Pick up the cup:
+### How to Pick up a cup
 * Hit record, then hold the grip until the timer runs out 
 * You can choose 5s, 10s, 20s, infinite for timer
 * Only thumb, index, middle, ring fingers can be recorded
