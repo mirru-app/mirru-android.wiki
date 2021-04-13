@@ -13,6 +13,18 @@ We will guide you through how to use the app with the hand, and give you a coupl
 * Can the user successfully pick up the objects with fist and hook grip?
 * Can the user successfully pick up the objects with pinch and tripod grip?
 
+### Questions
+* What do you think? 
+* Why/What/When/Where/How?
+* What did you think about the button?
+* What did you think about the thumb control?
+* Would you rather the thumb have a freeze option or have the thumb toggle in and out?
+* What did you think about the timer?
+* What is the number one thing that could be improved?
+* Would you prefer this app to be on your phone or embedded into your prosthesis?
+* If this were available now, would you be willing to take this home and incorporate this into your routine?
+* How much time would you be willing to take to set this up?
+* How do you think this app could integrate with your existing prosthesis?
 
 
 
