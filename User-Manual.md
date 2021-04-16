@@ -13,15 +13,9 @@ Hold the button the hand or use the app to release
 For better control when recording a grip, you can freeze thumb. This is done in a two step process. First you record the position of the thumb that you need, let the timer run out, then click the button on the back of the hand to turn the freeze of the thumb. The LED should be illuminated when the thumb is frozen. Then you can record the rest of the fingers.
 
 ## How to use the button on the back of the hand
-**Freeze Thumb / Unfreeze thumb (toggle)** 
+**Freeze Thumb / Unfreeze thumb (toggle)** --> Quick Single click
 
-Quick Single click
+**Save current grip** --> Quick Triple click
 
-**How to save current grip** 
-
-Quick Triple click
-
-**How to load saved grip** 
-
-Quick Double click
+**Load saved grip** --> Quick Double click
 
