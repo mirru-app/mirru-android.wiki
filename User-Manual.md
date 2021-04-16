@@ -1,10 +1,10 @@
 Instructions for using the Android app with the Brunel Hand.
 
 ### How to Pick up a cup
-* Hit record, then hold the grip until the timer runs out 
+* Hit the record, then hold the grip until the timer runs out 
 You can choose 5s, 10s, 20s, infinite for timer
 * Only thumb, index, middle, ring fingers can be recorded
-* The thumb moves with an in and out motion
+* The thumb moves with an in and out motion. When picking up a cup, you want to first move the thumb in, then move the rest of the fingers.
 
 ### How to Release an object
 Hold the button the hand or use the app to release
