@@ -14,11 +14,14 @@ For better control when recording a grip, you can freeze thumb. This is done in 
 
 ### How to use the button on the back of the hand
 **Freeze Thumb / Unfreeze thumb (toggle)** 
+
 Quick Single click
 
-** How to save current grip** 
+**How to save current grip** 
+
 Quick Triple click
 
-** How to load saved grip** 
+**How to load saved grip** 
+
 Quick Double click
 
