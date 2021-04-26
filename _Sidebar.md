@@ -5,4 +5,5 @@
 
 **User Test Documentation**
 * [User Test #1](https://github.com/mirru-app/mirru-android/wiki/Example-User-Test)
+* [User Test #1 Feedback](https://github.com/mirru-app/mirru-android/wiki/Test-#1-Feedback)
 
